@@ -1,0 +1,277 @@
+{
+    "authors": [
+        "Safae Assal",
+        "Imane Mtal"
+    ],
+    "project": "Supermarket Big Data",
+    "audit_date": "2026-12-09T17:22:44.811619+00:00",
+    "data_type": "synthetic_sales_data",
+    "files_audited": 26,
+    "files_by_environment": {
+        "original": 13,
+        "test_cdc": 13
+    },
+    "sensitive_fields_detected": 0,
+    "traceability": {
+        "quality_report.json": true,
+        "quality_cdc_report.json": true,
+        "quality_cdc_test_report.json": true,
+        "ml_training_report.json": true,
+        "ml_evaluation_report.json": true
+    },
+    "quality_results": {
+        "quality_report.json": {
+            "success": true,
+            "rules": 19,
+            "passed": 19,
+            "percent": 100.0
+        },
+        "quality_cdc_report.json": {
+            "success": true,
+            "rules": 11,
+            "passed": 11,
+            "percent": 100.0
+        },
+        "quality_cdc_test_report.json": {
+            "success": true,
+            "rules": 11,
+            "passed": 11,
+            "percent": 100.0
+        }
+    },
+    "delta_tables": {
+        "bronze/ventes_batch": true,
+        "bronze/ventes_streaming": true,
+        "silver/ventes_batch": true,
+        "silver/ventes_streaming": true,
+        "gold/ventes_gold": true,
+        "bronze/ventes_streaming_test": true,
+        "silver/ventes_streaming_test": true,
+        "gold/ventes_gold_test": true
+    },
+    "checks": {
+        "original_csv": true,
+        "test_csv": true,
+        "sensitive_column_names": true,
+        "traceability": true,
+        "quality_reports": true,
+        "delta_log_directories": true
+    },
+    "details": [
+        {
+            "environment": "original",
+            "file": "analyse_heures.csv",
+            "rows": 14,
+            "columns": 3,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "analyse_paiements.csv",
+            "rows": 2,
+            "columns": 3,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "ca_mensuel.csv",
+            "rows": 13,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "cube_ventes.csv",
+            "rows": 864,
+            "columns": 9,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "kpi_global.csv",
+            "rows": 1,
+            "columns": 6,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "ml_model_comparison.csv",
+            "rows": 4,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "ml_predictions_test.csv",
+            "rows": 2340,
+            "columns": 6,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "performance_categories.csv",
+            "rows": 7,
+            "columns": 4,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "performance_magasins.csv",
+            "rows": 3,
+            "columns": 4,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "performance_produits.csv",
+            "rows": 15,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "predictions_ventes.csv",
+            "rows": 45,
+            "columns": 9,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "recommandations_stocks.csv",
+            "rows": 3,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "original",
+            "file": "ventes_dashboard.csv",
+            "rows": 32857,
+            "columns": 10,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "analyse_heures.csv",
+            "rows": 14,
+            "columns": 3,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "analyse_paiements.csv",
+            "rows": 2,
+            "columns": 3,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "ca_mensuel.csv",
+            "rows": 13,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "cube_ventes.csv",
+            "rows": 840,
+            "columns": 9,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "kpi_global.csv",
+            "rows": 1,
+            "columns": 6,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "ml_model_comparison.csv",
+            "rows": 4,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "ml_predictions_test.csv",
+            "rows": 2340,
+            "columns": 6,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "performance_categories.csv",
+            "rows": 7,
+            "columns": 4,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "performance_magasins.csv",
+            "rows": 3,
+            "columns": 4,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "performance_produits.csv",
+            "rows": 15,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "predictions_ventes.csv",
+            "rows": 45,
+            "columns": 9,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "recommandations_stocks.csv",
+            "rows": 3,
+            "columns": 5,
+            "sensitive_fields": [],
+            "status": "OK"
+        },
+        {
+            "environment": "test_cdc",
+            "file": "ventes_dashboard.csv",
+            "rows": 32851,
+            "columns": 10,
+            "sensitive_fields": [],
+            "status": "OK"
+        }
+    ],
+    "status": "success",
+    "limitations": [
+        "Audit des noms de colonnes uniquement.",
+        "Verification de presence des rapports et journaux Delta.",
+        "Les controles ne constituent pas une certification RGPD.",
+        "Les acces et secrets doivent etre audites separement."
+    ]
+}

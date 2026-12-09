@@ -1,0 +1,150 @@
+name: supermarket_bigdata
+
+services:
+
+  zookeeper:
+    image: quay.io/debezium/zookeeper:2.7
+    container_name: supermarket-zookeeper
+    pull_policy: never
+    restart: unless-stopped
+
+  kafka:
+    image: quay.io/debezium/kafka:2.7
+    container_name: supermarket-kafka
+    pull_policy: never
+    depends_on:
+      - zookeeper
+    environment:
+      ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_BROKER_ID: 1
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+    restart: unless-stopped
+
+  mysql:
+    image: quay.io/debezium/example-mysql:2.7
+    container_name: supermarket-mysql
+    pull_policy: never
+    ports:
+      - "127.0.0.1:3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD:?Variable requise}"
+      MYSQL_USER: mysqluser
+      MYSQL_PASSWORD: "${MYSQL_PASSWORD:?Variable requise}"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    restart: unless-stopped
+
+  connect:
+    image: quay.io/debezium/connect:2.7
+    container_name: supermarket-connect
+    pull_policy: never
+    depends_on:
+      - kafka
+      - mysql
+    ports:
+      - "127.0.0.1:8083:8083"
+    environment:
+      BOOTSTRAP_SERVERS: kafka:9092
+      GROUP_ID: 1
+      CONFIG_STORAGE_TOPIC: supermarket_connect_configs
+      OFFSET_STORAGE_TOPIC: supermarket_connect_offsets
+      STATUS_STORAGE_TOPIC: supermarket_connect_statuses
+      CONFIG_STORAGE_REPLICATION_FACTOR: 1
+      OFFSET_STORAGE_REPLICATION_FACTOR: 1
+      STATUS_STORAGE_REPLICATION_FACTOR: 1
+    restart: unless-stopped
+
+  kafka-ui:
+    image: provectuslabs/kafka-ui:latest
+    container_name: supermarket-kafka-ui
+    pull_policy: never
+    depends_on:
+      - kafka
+      - connect
+    ports:
+      - "127.0.0.1:8090:8080"
+    environment:
+      KAFKA_CLUSTERS_0_NAME: Supermarket
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+      KAFKA_CLUSTERS_0_KAFKACONNECT_0_NAME: Debezium
+      KAFKA_CLUSTERS_0_KAFKACONNECT_0_ADDRESS: http://connect:8083
+    restart: unless-stopped
+
+  spark:
+    image: quay.io/jupyter/pyspark-notebook:spark-4.0.0
+    container_name: supermarket-spark
+    pull_policy: never
+    ports:
+      - "127.0.0.1:8889:8888"
+      - "127.0.0.1:4040:4040"
+    volumes:
+      - ./:/home/jovyan/work
+    environment:
+      SPARK_LOCAL_IP: "127.0.0.1"
+      PYTHONPATH: "/usr/local/spark/python/lib/pyspark.zip:/usr/local/spark/python/lib/py4j-0.10.9.9-src.zip"
+    restart: unless-stopped
+
+  airflow:
+    build:
+      context: ./airflow
+      dockerfile: Dockerfile
+    container_name: supermarket-airflow
+    user: "50000:0"
+    depends_on:
+      - spark
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      AIRFLOW__CORE__PARALLELISM: "1"
+      AIRFLOW__CORE__MAX_ACTIVE_TASKS_PER_DAG: "1"
+      AIRFLOW__CORE__MAX_ACTIVE_RUNS_PER_DAG: "1"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+      - airflow_data:/opt/airflow
+      - /var/run/docker.sock:/var/run/docker.sock
+    command: standalone
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: supermarket-prometheus
+    pull_policy: never
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+      - "--storage.tsdb.retention.time=7d"
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: supermarket-grafana
+    pull_policy: never
+    depends_on:
+      - prometheus
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+    restart: unless-stopped
+
+volumes:
+  mysql_data:
+  airflow_data:
+  prometheus_data:
+  grafana_data:

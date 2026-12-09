@@ -1,0 +1,45 @@
+{
+    "validation_results": [
+        {
+            "model": "linear_regression",
+            "dataset": "validation",
+            "mae": 24.076783576080874,
+            "rmse": 30.371033978781117,
+            "r2": 0.6482536019256115
+        },
+        {
+            "model": "random_forest",
+            "dataset": "validation",
+            "mae": 24.025562402253332,
+            "rmse": 30.37105331488131,
+            "r2": 0.6482531540379456
+        },
+        {
+            "model": "gradient_boosted_trees",
+            "dataset": "validation",
+            "mae": 24.376774973632596,
+            "rmse": 30.793342317575913,
+            "r2": 0.6384035456430266
+        },
+        {
+            "model": "baseline_7j",
+            "dataset": "validation",
+            "mae": 42.147529200359415,
+            "rmse": 52.48987621226614,
+            "r2": -0.05065855391808949
+        }
+    ],
+    "best_ml_model": "linear_regression",
+    "best_overall_method": "linear_regression",
+    "improvement_percent": 42.13925394687092,
+    "test_metrics": {
+        "mae": 23.707148579475582,
+        "rmse": 30.446594508533252,
+        "r2": 0.643811363356112
+    },
+    "baseline_test_metrics": {
+        "mae": 41.32625152625161,
+        "rmse": 52.171435793122036,
+        "r2": -0.045847088151212745
+    }
+}

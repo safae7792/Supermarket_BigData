@@ -1,0 +1,27 @@
+
+services:
+
+  airflow:
+    volumes:
+      - ./:/opt/project
+
+  metrics-exporter:
+    build:
+      context: ./monitoring/exporter
+      dockerfile: Dockerfile
+    container_name: supermarket-metrics-exporter
+    command: python -u /app/metrics_exporter.py
+    volumes:
+      - ./docs:/home/jovyan/work/docs:ro
+      - ./lakehouse:/home/jovyan/work/lakehouse:ro
+    restart: unless-stopped
+
+  airflow-exporter:
+    build:
+      context: ./monitoring/exporter
+      dockerfile: Dockerfile
+    container_name: supermarket-airflow-exporter
+    command: python -u /app/airflow_metrics.py
+    volumes:
+      - airflow_data:/opt/airflow:ro
+    restart: unless-stopped

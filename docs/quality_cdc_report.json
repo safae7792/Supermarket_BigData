@@ -1,0 +1,360 @@
+{
+    "success": true,
+    "results": [
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "transaction_id"
+                },
+                "meta": {},
+                "id": "b605de50-fd6e-41e9-981c-31c0a8d32945",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "produit"
+                },
+                "meta": {},
+                "id": "b458b242-09aa-48fd-99ff-76b961179b02",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "quantite"
+                },
+                "meta": {},
+                "id": "ba3cd15f-e341-481d-91ba-42ac6efbc34c",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_between",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "quantite",
+                    "min_value": 1.0
+                },
+                "meta": {},
+                "id": "c86b0a1c-7959-41ad-aec2-af628f8fb6b1",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "prix_unitaire"
+                },
+                "meta": {},
+                "id": "f733afdd-62ab-47a7-8ea3-1012103195f1",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_between",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "prix_unitaire",
+                    "min_value": 0.01
+                },
+                "meta": {},
+                "id": "33a38653-bc2b-4a74-9d8f-2d217e0406fd",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "remise"
+                },
+                "meta": {},
+                "id": "f5c72ab0-9cef-4fd0-99cc-1ccd9591b624",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_between",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "remise",
+                    "min_value": 0.0,
+                    "max_value": 100.0
+                },
+                "meta": {},
+                "id": "8054722e-04d5-4bf2-ae5f-3e576096ba56",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "montant_total"
+                },
+                "meta": {},
+                "id": "4fd3a950-1727-4d69-bf1c-c21fabcfc3f0",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_in_set",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "montant_coherent",
+                    "value_set": [
+                        1
+                    ]
+                },
+                "meta": {},
+                "id": "5467769a-140c-4d0a-a4ac-ccc885664945",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_in_set",
+                "kwargs": {
+                    "batch_id": "cdc_spark-ventes_cdc",
+                    "column": "operation",
+                    "value_set": [
+                        "r",
+                        "c",
+                        "u"
+                    ]
+                },
+                "meta": {},
+                "id": "b7b5468d-7cec-4fa1-b2e2-1ccb795350a0",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 9,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        }
+    ],
+    "suite_name": "cdc_quality_suite",
+    "suite_parameters": {},
+    "statistics": {
+        "evaluated_expectations": 11,
+        "successful_expectations": 11,
+        "unsuccessful_expectations": 0,
+        "success_percent": 100.0
+    },
+    "meta": {
+        "great_expectations_version": "1.25.0",
+        "batch_spec": {
+            "batch_data": "SparkDataFrame"
+        },
+        "batch_markers": {
+            "ge_load_time": "20261201T193228.873259Z"
+        },
+        "active_batch_definition": {
+            "datasource_name": "cdc_spark",
+            "data_connector_name": "fluent",
+            "data_asset_name": "ventes_cdc",
+            "batch_identifiers": {
+                "dataframe": "<DATAFRAME>"
+            }
+        },
+        "validation_id": "92faad70-2781-4dca-a2dd-fb9a769c31c6",
+        "checkpoint_id": null,
+        "run_id": {
+            "run_name": null,
+            "run_time": "2026-12-01T19:32:38.881137+00:00"
+        },
+        "validation_time": "2026-12-01T19:32:38.881137+00:00",
+        "batch_parameters": {
+            "dataframe": "<DATAFRAME>"
+        }
+    },
+    "id": null,
+    "bronze_version": 2
+}

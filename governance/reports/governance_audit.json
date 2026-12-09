@@ -1,0 +1,109 @@
+{
+    "author": "Safae Assal",
+    "project": "Supermarket Big Data",
+    "audit_date": "2026-12-02T11:07:44.916796+00:00",
+    "data_type": "synthetic_sales_data",
+    "files_audited": 13,
+    "personal_field_names_detected": 0,
+    "traceability": {
+        "quality_report.json": true,
+        "quality_cdc_report.json": true,
+        "ml_training_report.json": true,
+        "ml_evaluation_report.json": true
+    },
+    "details": [
+        {
+            "fichier": "analyse_heures.csv",
+            "lignes": 14,
+            "colonnes": 3,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "analyse_paiements.csv",
+            "lignes": 2,
+            "colonnes": 3,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "ca_mensuel.csv",
+            "lignes": 13,
+            "colonnes": 5,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "cube_ventes.csv",
+            "lignes": 864,
+            "colonnes": 9,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "kpi_global.csv",
+            "lignes": 1,
+            "colonnes": 6,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "ml_model_comparison.csv",
+            "lignes": 4,
+            "colonnes": 5,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "ml_predictions_test.csv",
+            "lignes": 2340,
+            "colonnes": 6,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "performance_categories.csv",
+            "lignes": 7,
+            "colonnes": 4,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "performance_magasins.csv",
+            "lignes": 3,
+            "colonnes": 4,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "performance_produits.csv",
+            "lignes": 15,
+            "colonnes": 5,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "predictions_ventes.csv",
+            "lignes": 45,
+            "colonnes": 9,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "recommandations_stocks.csv",
+            "lignes": 3,
+            "colonnes": 5,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        },
+        {
+            "fichier": "ventes_dashboard.csv",
+            "lignes": 32857,
+            "colonnes": 10,
+            "champs_personnels_detectes": [],
+            "status": "OK"
+        }
+    ],
+    "status": "success",
+    "limitations": "Audit des noms de colonnes uniquement. Ne constitue pas une certification RGPD."
+}

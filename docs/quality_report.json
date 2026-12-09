@@ -1,0 +1,575 @@
+{
+    "success": true,
+    "results": [
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "transaction_id"
+                },
+                "meta": {},
+                "id": "13eb4a6b-d1ba-4722-bf84-1d017732f2ef",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_unique",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "transaction_id"
+                },
+                "meta": {},
+                "id": "28806f0c-2987-4742-bedc-ddde5a2c82e6",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "produit_id"
+                },
+                "meta": {},
+                "id": "feef87b9-102b-41d6-8a28-c81ad3c28270",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "produit"
+                },
+                "meta": {},
+                "id": "0bfcb85a-e22d-4fa8-b3d1-60c8e429a934",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "categorie"
+                },
+                "meta": {},
+                "id": "a010807e-22dc-4741-8bf7-ff7e68ffacef",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "quantite"
+                },
+                "meta": {},
+                "id": "453575bd-b610-42e1-8b60-b4b52c122125",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_between",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "quantite",
+                    "min_value": 1.0
+                },
+                "meta": {},
+                "id": "45d43120-2a2f-42c6-b890-163d8ea29bec",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "prix_unitaire"
+                },
+                "meta": {},
+                "id": "6db5f0d8-0b5e-4f07-aef8-4e429a392d08",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_between",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "prix_unitaire",
+                    "min_value": 0.01
+                },
+                "meta": {},
+                "id": "49714865-e021-4a53-881a-78d80f280628",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "remise"
+                },
+                "meta": {},
+                "id": "f380b2b8-c6d4-4019-b3f4-4b2fc493e8a6",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_between",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "remise",
+                    "min_value": 0.0,
+                    "max_value": 100.0
+                },
+                "meta": {},
+                "id": "8a3689cd-2347-4de8-80fa-74dd986419b2",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "date_vente"
+                },
+                "meta": {},
+                "id": "e697059c-6601-43a5-8361-565701b62201",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "magasin_id"
+                },
+                "meta": {},
+                "id": "e3c94363-154e-4233-a664-0e2f058cf3f8",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_in_set",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "magasin_id",
+                    "value_set": [
+                        "M001",
+                        "M002",
+                        "M003"
+                    ]
+                },
+                "meta": {},
+                "id": "73426395-de05-45d1-8bd9-9910afa44f94",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "mode_paiement"
+                },
+                "meta": {},
+                "id": "3f48de0b-669e-410f-9f05-855b34533fdc",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_in_set",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "mode_paiement",
+                    "value_set": [
+                        "Carte",
+                        "Especes"
+                    ]
+                },
+                "meta": {},
+                "id": "bbb38706-0ee5-4552-b1e9-7aae33ae17ec",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_not_be_null",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "montant_total"
+                },
+                "meta": {},
+                "id": "c2cc0661-178f-44c7-88ef-2cfd90c0ea10",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_column_values_to_be_in_set",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "column": "montant_coherent",
+                    "value_set": [
+                        1
+                    ]
+                },
+                "meta": {},
+                "id": "660fac78-1a00-41d4-99a9-ad05ef620730",
+                "severity": "critical"
+            },
+            "result": {
+                "element_count": 1000000,
+                "unexpected_count": 0,
+                "unexpected_percent": 0.0,
+                "partial_unexpected_list": [],
+                "missing_count": 0,
+                "missing_percent": 0.0,
+                "unexpected_percent_total": 0.0,
+                "unexpected_percent_nonmissing": 0.0,
+                "partial_unexpected_counts": []
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        },
+        {
+            "success": true,
+            "expectation_config": {
+                "type": "expect_table_row_count_to_equal",
+                "kwargs": {
+                    "batch_id": "supermarket_spark-ventes_bronze",
+                    "value": 1000000
+                },
+                "meta": {},
+                "id": "608dfdb2-4d50-462f-8f56-709bc2984899",
+                "severity": "critical"
+            },
+            "result": {
+                "observed_value": 1000000
+            },
+            "meta": {},
+            "exception_info": {
+                "raised_exception": false,
+                "exception_traceback": null,
+                "exception_message": null
+            }
+        }
+    ],
+    "suite_name": "supermarket_quality_suite",
+    "suite_parameters": {},
+    "statistics": {
+        "evaluated_expectations": 19,
+        "successful_expectations": 19,
+        "unsuccessful_expectations": 0,
+        "success_percent": 100.0
+    },
+    "meta": {
+        "great_expectations_version": "1.25.0",
+        "batch_spec": {
+            "batch_data": "SparkDataFrame"
+        },
+        "batch_markers": {
+            "ge_load_time": "20261209T170426.429174Z"
+        },
+        "active_batch_definition": {
+            "datasource_name": "supermarket_spark",
+            "data_connector_name": "fluent",
+            "data_asset_name": "ventes_bronze",
+            "batch_identifiers": {
+                "dataframe": "<DATAFRAME>"
+            }
+        },
+        "validation_id": "a8184ef2-a85f-4867-b258-7ca425fb0dae",
+        "checkpoint_id": null,
+        "run_id": {
+            "run_name": null,
+            "run_time": "2026-12-09T17:04:40.751628+00:00"
+        },
+        "validation_time": "2026-12-09T17:04:40.751628+00:00",
+        "batch_parameters": {
+            "dataframe": "<DATAFRAME>"
+        }
+    },
+    "id": null
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "model": "linear_regression",
+        "training_seconds": 9.18,
+        "training_rows": 11070,
+        "path": "/home/jovyan/work/models/safae/linear_regression",
+        "status": "success"
+    },
+    {
+        "model": "random_forest",
+        "training_seconds": 3.84,
+        "training_rows": 11070,
+        "path": "/home/jovyan/work/models/safae/random_forest",
+        "status": "success"
+    },
+    {
+        "model": "gradient_boosted_trees",
+        "training_seconds": 6.42,
+        "training_rows": 11070,
+        "path": "/home/jovyan/work/models/safae/gradient_boosted_trees",
+        "status": "success"
+    }
+]

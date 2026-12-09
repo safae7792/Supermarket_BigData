@@ -1,0 +1,63 @@
+
+# Environnements virtuels
+.venv/
+.venv_mlflow/
+venv/
+
+# Secrets et mots de passe
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Journaux
+airflow/logs/
+*.log
+
+# Stockage local MLflow
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+mlartifacts/
+
+# Donnees volumineuses
+data/ventes_historiques.csv
+lakehouse/
+models/
+dashboard/data/
+
+# Configuration locale
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environnement de test
+dashboard_test/data/
+
+# Stockage MLflow sous Airflow
+mlflow_airflow/
+
+# Checkpoints et bases locales
+checkpoints/
+*.db-shm
+*.db-wal
+
+# Archives de livraison
+Supermarket_*.zip
+
+# Sauvegardes locales susceptibles de contenir des secrets
+*.bak
+
+# Anciennes versions et sauvegardes
+docs/*_backup.txt
+docs/supermarket_pipeline_v15.txt
+scripts/*_backup.py
+scripts/*_avant_version.py
